@@ -1,4 +1,3 @@
-# DDD (Domain Drive Design)
 ![CleanShot 2024-02-27 at 18 04 11@2x](https://github.com/FuelLabs/fuel-explorer/assets/2029172/b0ac7585-3521-4476-8750-7c16b261edd6)
 
 - The access is always from inside to outside, never opposite.
